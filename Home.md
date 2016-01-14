@@ -1,4 +1,4 @@
-# Frequently Asked Questions (FAQs) <br/> Course 2 - Module 2
+# Frequently Asked Questions (FAQs) - Course 2 Module 2
 
 ---
 
@@ -36,6 +36,6 @@ The "belongs_to" will be the same whether it is a "has_one"" or "has_many".
 
 * [Rails Guides - Active Record Associations](http://guides.rubyonrails.org/association_basics.html)
 
-[Back To Top](#-frequently-asked-questions-faqs-br-course-2---module-2)
+[Back To Top](#frequently-asked-questions-faqs---course-2-module-2)
 
 ----
