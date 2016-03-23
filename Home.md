@@ -22,7 +22,7 @@ rake db:migrate
 ```
 
 `PersonalInfo` class in `personal_info.rb` was created with the "belongs_to".
-But the previous `Person` class in `person.rb` was not updated with the "has_one" as it is shown in the video.
+But the previous `Person` class in `person.rb` was not updated with the "has_one" as was shown in the video.
 
 Why is that?
 
